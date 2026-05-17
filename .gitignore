@@ -1,0 +1,11 @@
+node_modules/
+dist/
+server/data/
+server/docker-eye
+server/docker-eye-app
+*.db
+*.db-shm
+*.db-wal
+.DS_Store
+web/dist/
+server/web/dist/

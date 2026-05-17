@@ -1,0 +1,9 @@
+services:
+  docker-eye:
+    build: .
+    container_name: docker-eye
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+    ports:
+      - 3000:3000
+    restart: unless-stopped
